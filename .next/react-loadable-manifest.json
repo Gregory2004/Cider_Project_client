@@ -1,0 +1,52 @@
+{
+  "app\\page.js -> @/components/Footer/Contacts": {
+    "id": "app\\page.js -> @/components/Footer/Contacts",
+    "files": [
+      "static/chunks/_app-pages-browser_components_Footer_Contacts_js.js"
+    ]
+  },
+  "app\\page.js -> @/components/Header/Svoboda": {
+    "id": "app\\page.js -> @/components/Header/Svoboda",
+    "files": [
+      "static/css/_app-pages-browser_components_Header_Svoboda_js.css",
+      "static/chunks/_app-pages-browser_components_Header_Svoboda_js.js"
+    ]
+  },
+  "app\\page.js -> @/components/Main/Section1": {
+    "id": "app\\page.js -> @/components/Main/Section1",
+    "files": [
+      "static/css/_app-pages-browser_components_Main_Section1_js.css",
+      "static/chunks/_app-pages-browser_components_Main_Section1_js.js"
+    ]
+  },
+  "app\\page.js -> @/components/Main/Section2": {
+    "id": "app\\page.js -> @/components/Main/Section2",
+    "files": [
+      "static/chunks/_app-pages-browser_components_Main_Section2_js.js"
+    ]
+  },
+  "app\\page.js -> @/components/Main/Section3": {
+    "id": "app\\page.js -> @/components/Main/Section3",
+    "files": [
+      "static/chunks/_app-pages-browser_components_Main_Section3_js.js"
+    ]
+  },
+  "app\\page.js -> @/components/Main/Section4": {
+    "id": "app\\page.js -> @/components/Main/Section4",
+    "files": [
+      "static/chunks/_app-pages-browser_components_Main_Section4_js.js"
+    ]
+  },
+  "app\\page.js -> @/components/Navbar/Navbar": {
+    "id": "app\\page.js -> @/components/Navbar/Navbar",
+    "files": [
+      "static/chunks/_app-pages-browser_components_Navbar_Navbar_js.js"
+    ]
+  },
+  "node_modules\\next\\dist\\client\\dev\\hot-reloader\\app\\use-websocket.js -> @vercel/turbopack-ecmascript-runtime/browser/dev/hmr-client/hmr-client.ts": {
+    "id": "node_modules\\next\\dist\\client\\dev\\hot-reloader\\app\\use-websocket.js -> @vercel/turbopack-ecmascript-runtime/browser/dev/hmr-client/hmr-client.ts",
+    "files": [
+      "static/chunks/_app-pages-browser_node_modules_next_dist_client_dev_noop-turbopack-hmr_js.js"
+    ]
+  }
+}

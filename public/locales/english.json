@@ -1,0 +1,39 @@
+{
+  "section1": "Home",
+  "section2": "Assortment",
+  "section3": "Blog",
+  "section4": "About us",
+  "section5": "Contacts",
+  "freedom": "FREEDOM OF TASTE",
+  "inspired": "INSPIRED BY NATURE",
+  "chooseFlavorOfMood": "Choose the flavor of your mood",
+  "ciderApricot": "Apricot cider",
+  "ciderApple": "Apple cider",
+  "ciderPomegranate": "Pomegranate cider",
+  "ciderCherry": "Cherry cider",
+  "ciderPlum": "Plum cider",
+  "readBlog": "Read our blog",
+  "aboutUs": "About us",
+  "aboutUsText": "Terev is a new culture of cider. We combine tradition and innovation to create natural, high-quality, and affordable beverages. Our cider is not just a taste — it’s a lifestyle inspired by nature and freedom of choice.\nOur mission is to make quality alcoholic beverages accessible to everyone while promoting mindful consumption.\nWe aim to change the perception of alcohol by offering high quality and affordability to all.",
+  
+  "nb_ntrcns_title": "Accessibility and friendliness",
+  "nb_ntrcns_text": "A simple and understandable product for a wide range of consumers. Cider as a drink that brings people together at friendly gatherings.",
+  
+  "nb_emotions_title": "Emotions and inspiration",
+  "nb_emotions_text": "Creating vivid moments and associations with nature, travel, and celebrations. Visual brand aesthetics inspiring consumers.",
+  
+  "nb_freedom_title": "Freedom and ease",
+  "nb_freedom_text": "Cider as a choice for those who value freedom and moments of enjoying life. A light taste creating an atmosphere of relaxation and carefreeness.",
+  
+  "nb_natural_title": "Naturalness and authenticity",
+  "nb_natural_text": "Using only natural ingredients without artificial additives. Honesty in recipe and production technology.",
+  
+  "contacts": "Contacts",
+  "addressLine1": "75 K. Unanyan St., Land plot Nor Ughi 0615",
+  "addressLine2": "Nor Ughi village, Ararat region, Armenia",
+  "name": "First name",
+  "surname": "Last name",
+  "email": "Email*",
+  "message": "Message text...",
+  "send": "Send"
+}
